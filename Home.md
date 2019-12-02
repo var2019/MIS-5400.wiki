@@ -2,7 +2,7 @@ Welcome to the MIS-5400 wiki!
 
 The following data is acquired from Bureau of Economic Analysis website
 
-Data fields include various income information,Year. For example, Government social benefits to the person, Social security, Medicare, , unemployment insurance,Veteran's benefits,etc 
+Data fields include various income information,Year. For example, Government social benefits to the person, Social security, Medicare, unemployment insurance,Veteran's benefits,etc 
 Personal consumption expenditure fields such as Durable goods,non durable goods motor vehicles,Life insurance,food and meals,clothing,gasoline,household products,pharmaceutical products etc.
 
 
